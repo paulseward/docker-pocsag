@@ -1,0 +1,9 @@
+services:
+  busybox:
+    image: pocsagsdr:latest
+    container_name: pocsagsdr
+    stdin_open: true
+    tty: true
+    entrypoint: /bin/153.35.sh
+    devices:
+      - /dev/bus/usb:/dev/bus/usb
